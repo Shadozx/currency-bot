@@ -1,0 +1,33 @@
+{
+  "sources": [
+    {
+      "id": "obmen24_lviv",
+      "name": "Обмін24 Львів (@obmen24Lviv)",
+      "kind": "telegram",
+      "url": "https://t.me/obmen24Lviv",
+      "city": "Львів",
+      "enabled": true,
+      "config": {
+        "apply_new_usd_offset": true
+      }
+    },
+    {
+      "id": "minfin_auction_lviv_usd",
+      "name": "Мінфін Аукціон — Львів (USD)",
+      "kind": "minfin_auction",
+      "url": "https://minfin.com.ua/ua/currency/auction/usd/buy/lvov/",
+      "city": "Львів",
+      "enabled": false,
+      "config": {}
+    },
+    {
+      "id": "minfin_usd",
+      "name": "Мінфін — Банки / НБУ / Ринок (USD)",
+      "kind": "minfin_currency",
+      "url": "https://minfin.com.ua/ua/currency/usd/",
+      "city": "Україна",
+      "enabled": false,
+      "config": {}
+    }
+  ]
+}
